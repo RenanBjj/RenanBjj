@@ -1,0 +1,84 @@
+%PDF-1.4
+%----
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+3 0 obj
+<< /Length 5905 >>
+stream
+0.10 0.19 0.29 rg BT /F2 17.2 Tf 1 0 0 1 39.0 803.0 Tm (RENAN MARQUES RODRIGUES) Tj ET
+0.10 0.19 0.29 rg BT /F2 9.6 Tf 1 0 0 1 39.0 782.0 Tm (ENGENHEIRO DE DADOS | AWS | PYSPARK | APACHE ICEBERG | TERRAFORM) Tj ET
+0.38 0.43 0.49 rg BT /F1 8.05 Tf 1 0 0 1 39.0 765.0 Tm (Santo Andr\351, SP | renanbjj88@gmail.com | github.com/RenanBjj | linkedin.com/in/renan-marques-rodrigues) Tj ET
+0.78 0.83 0.88 RG .65 w 39 749.0 m 557 749.0 l S
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 736.0 Tm (RESUMO PROFISSIONAL) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.9 Tf 1 0 0 1 39.0 721.0 Tm (Engenheiro de Dados com atua\347\343o ponta a ponta em solu\347\365es AWS para o setor financeiro: desenho t\351cnico, desenvolvimento,) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.9 Tf 1 0 0 1 39.0 708.7 Tm (testes, governan\347a, IaC e implanta\347\343o em produ\347\343o. Experi\352ncia com AWS Glue, PySpark, Spark SQL, Athena, Apache Iceberg,) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.9 Tf 1 0 0 1 39.0 696.4 Tm (Terraform e Lake Formation. Certifica\347\365es Databricks Data Engineer Professional e Associate.) Tj ET
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 674.2 Tm (COMPET\312NCIAS T\311CNICAS) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 659.2 Tm (Processamento e Lakehouse: Python, SQL, PySpark, Apache Spark, Spark SQL, Pandas, Databricks, Delta Lake, Apache Iceberg,) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 647.4 Tm (Parquet e processamento batch/incremental.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 633.7 Tm (AWS e Governan\347a: AWS Glue, S3, Athena, Glue Data Catalog, Lake Formation, IAM, KMS, Secrets Manager, CloudWatch e Aurora) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 622.0 Tm (PostgreSQL.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 608.2 Tm (Infraestrutura e Qualidade: Terraform, Git, AWS CodeBuild, CI/CD, Pytest, testes unit\341rios e de integra\347\343o, tuning e) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 596.5 Tm (troubleshooting de Spark.) Tj ET
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 575.8 Tm (EXPERI\312NCIA PROFISSIONAL) Tj ET
+0.10 0.19 0.29 rg BT /F2 9.1 Tf 1 0 0 1 39.0 560.8 Tm (Engenheiro de Dados | NTT DATA | 2026 - Atual) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 545.8 Tm (- Respons\341vel pelo desenho t\351cnico, desenvolvimento, testes, documenta\347\343o e implanta\347\343o de solu\347\365es em ambientes de) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 533.8 Tm (desenvolvimento, homologa\347\343o e produ\347\343o.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 519.4 Tm (- Cria\347\343o de pipelines de concilia\347\343o e gest\343o de pend\352ncias com AWS Glue, PySpark, Spark SQL e Apache Iceberg, integrando) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 507.4 Tm (m\372ltiplas fontes e publicando dados anal\355ticos e operacionais.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 493.0 Tm (- Implementa\347\343o de processamento incremental e transforma\347\365es parametrizadas, com otimiza\347\343o usando AQE, salting, broadcast) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 481.0 Tm (joins e an\341lise de Spark event logs.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 466.6 Tm (- Desenvolvimento de enriquecimento de dados para an\341lises antifraude com AWS Glue, Python/Pandas e Athena, incluindo matching,) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 454.6 Tm (tratamento de dados e deduplica\347\343o.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 440.2 Tm (- Integra\347\343o governada de dados de Machine Learning entre contas AWS, usando Lake Formation, Glue Data Catalog, PySpark e) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 428.2 Tm (Parquet particionado.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 413.8 Tm (- Provisionamento de infraestrutura com Terraform, pr\341ticas de CI/CD, monitoramento, pol\355ticas de acesso e testes) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 401.8 Tm (automatizados.) Tj ET
+0.10 0.19 0.29 rg BT /F2 9.05 Tf 1 0 0 1 39.0 387.4 Tm (Analista de Dados e Opera\347\365es de Neg\363cio | \323tica Holy Glasses | 2022 - 2026) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 373.4 Tm (- An\341lise de vendas, clientes, produtos e estoque com Power BI, SQL e Python; automa\347\343o de rotinas e projeto Lakehouse em) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 50.0 361.4 Tm (Databricks \(Bronze, Silver e Gold\).) Tj ET
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 340.0 Tm (PROJETOS PESSOAIS EM DESTAQUE) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 325.0 Tm (- Databricks Optical Sales - pipeline de ingest\343o e tratamento com Databricks/PySpark e an\341lises em Power BI.) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.55 Tf 1 0 0 1 40.0 310.6 Tm (- Python AI Data Cleaner - automa\347\343o de limpeza, transforma\347\343o e explora\347\343o de dados com Python e IA.) Tj ET
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 289.2 Tm (CERTIFICA\307\325ES) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.6 Tf 1 0 0 1 39.0 274.2 Tm (Databricks Certified Data Engineer Professional \(2026\) | Databricks Certified Data Engineer Associate \(2025\)) Tj ET
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 253.3 Tm (FORMA\307\303O) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 238.3 Tm (Tecn\363logo em An\341lise e Desenvolvimento de Sistemas - FATAP \(2022-2024\) | Engenharia de Dados - SoulCode Academy \(2024, forma\347\343o) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.5 Tf 1 0 0 1 39.0 226.6 Tm (complementar\)) Tj ET
+0.10 0.19 0.29 rg BT /F2 10 Tf 1 0 0 1 39.0 205.8 Tm (IDIOMAS) Tj ET
+0.17 0.22 0.29 rg BT /F1 8.6 Tf 1 0 0 1 39.0 190.8 Tm (Ingl\352s: C1 \(avan\347ado\) | Franc\352s: A2 \(b\341sico\)) Tj ET
+0.78 0.83 0.88 RG .65 w 39 29.0 m 557 29.0 l S
+0.38 0.43 0.49 rg BT /F1 7.3 Tf 1 0 0 1 39.0 18.0 Tm (Curr\355culo p\372blico - detalhes operacionais e contatos adicionais dispon\355veis sob solicita\347\343o.) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+7 0 obj
+<< /Title (Curriculo Publico - Renan Marques Rodrigues) /Author (Renan Marques Rodrigues) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000112 00000 n 
+0000000214 00000 n 
+0000006170 00000 n 
+0000006227 00000 n 
+0000006369 00000 n 
+0000006418 00000 n 
+trailer
+<< /Size 8 /Root 6 0 R /Info 7 0 R >>
+startxref
+6526
+%%EOF
